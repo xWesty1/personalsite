@@ -115,8 +115,9 @@ a:hover {
 .journal-list a {
     text-decoration: none;
     color: var(--text-color);
-    display: flex;
-    gap: 2rem;
+    display: grid;
+    grid-template-columns: 11.5rem 1fr;
+    column-gap: 2rem;
 }
 
 .journal-list a:hover {
@@ -241,8 +242,16 @@ footer {
     }
 
     .journal-list a {
-        flex-direction: column-reverse;
+        grid-template-columns: 1fr;
         gap: 0.25rem;
+    }
+
+    .journal-list .title {
+        grid-row: 1;
+    }
+
+    .journal-list .date {
+        grid-row: 2;
     }
 
     .video-grid {

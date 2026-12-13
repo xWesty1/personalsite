@@ -25,15 +25,168 @@
         <main>
             <section id="home">
                 <p class="label">Contact</p>
-                <p>weste640@umn.edu</p>
-                <p><a href="https://linkedin.com/in/jacksonwesterhaus" target="_blank">linkedin</a></p>
+                <p class="contact-links">
+                    <a href="mailto:weste640@umn.edu">weste640@umn.edu</a>
+                    <span class="sep">·</span>
+                    <a href="https://github.com/xWesty1" target="_blank" rel="noopener noreferrer">github</a>
+                    <span class="sep">·</span>
+                    <a href="https://linkedin.com/in/jacksonwesterhaus" target="_blank" rel="noopener noreferrer">linkedin</a>
+                </p>
             </section>
+
+            <details class="resume-toggle">
+                <summary class="resume-summary">Resume</summary>
+                <section id="resume" aria-label="Resume">
+                <div class="resume-section">
+                    <h2 class="resume-heading">Education</h2>
+
+                    <div class="resume-entry">
+                        <div class="resume-row">
+                            <span class="resume-org">University of Minnesota – Twin Cities</span>
+                            <span class="resume-meta">Minneapolis, MN</span>
+                        </div>
+                        <div class="resume-row resume-sub">
+                            <span>B.S. in Data Science</span>
+                            <span class="resume-meta">Graduation: May 2027</span>
+                        </div>
+                        <div class="resume-row resume-sub">
+                            <span>College of Science &amp; Engineering</span>
+                            <span class="resume-meta">GPA: 3.5/4.0</span>
+                        </div>
+                    </div>
+
+                    <div class="resume-entry">
+                        <div class="resume-row">
+                            <span class="resume-org">Fundación Ortega-Marañón</span>
+                            <span class="resume-meta">Madrid, Spain</span>
+                        </div>
+                        <div class="resume-row resume-sub">
+                            <span>Art History &amp; Spanish</span>
+                            <span class="resume-meta">Spring 2026</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="resume-section">
+                    <h2 class="resume-heading">Technical Skills</h2>
+                    <ul class="resume-kv">
+                        <li><span class="resume-key">Languages:</span> Python, SQL</li>
+                        <li><span class="resume-key">Tools:</span> Snowflake, Apache Airflow, Streamlit, Power BI, Claude Code, Codex</li>
+                        <li><span class="resume-key">Engineering:</span> ETL, data ingestion, API integration, CI/CD, database monitoring</li>
+                    </ul>
+                </div>
+
+                <div class="resume-section">
+                    <h2 class="resume-heading">Professional Experience</h2>
+
+                    <div class="resume-entry">
+                        <div class="resume-row">
+                            <span class="resume-org">Royal Bank of Canada (RBC)</span>
+                            <span class="resume-meta">Minneapolis, MN</span>
+                        </div>
+                        <div class="resume-row resume-sub">
+                            <span>Software Developer – Intern</span>
+                            <span class="resume-meta">June 2026 – August 2026</span>
+                        </div>
+                        <ul class="resume-bullets">
+                            <li>Built Airflow pipelines for end-to-end Snowflake ingestion and performed historical backfills</li>
+                            <li>Extended a Streamlit tool with agents to coordinate CI/CD deployments, cutting deploy time by 25%</li>
+                            <li>Worked directly with business users to define data requirements, use cases, and accessibility needs</li>
+                            <li>Presented a proof of concept for natural language querying of Snowflake data using semantic views</li>
+                        </ul>
+                    </div>
+
+                    <div class="resume-entry">
+                        <div class="resume-row">
+                            <span class="resume-org">Pioneer Management Consulting</span>
+                            <span class="resume-meta">Minneapolis, MN</span>
+                        </div>
+                        <div class="resume-row resume-sub">
+                            <span>Data Engineer – Intern</span>
+                            <span class="resume-meta">December 2025 – January 2026</span>
+                        </div>
+                        <ul class="resume-bullets">
+                            <li>Automated the conversion of legacy spreadsheets into clean CSVs across 500+ energy projects</li>
+                            <li>Developed the underlying scripts using Claude Code and Codex, saving hundreds of hours of manual work</li>
+                            <li>Contributed to a cost-modeling front-end prototype that was ultimately sold to the client</li>
+                        </ul>
+                    </div>
+
+                    <div class="resume-entry">
+                        <div class="resume-row">
+                            <span class="resume-org">Principal Financial Group</span>
+                            <span class="resume-meta">Des Moines, IA</span>
+                        </div>
+                        <div class="resume-row resume-sub">
+                            <span>Infrastructure Engineer – Intern</span>
+                            <span class="resume-meta">May 2025 – August 2025</span>
+                        </div>
+                        <ul class="resume-bullets">
+                            <li>Built and tested a database monitor to address excessive alerts, reducing false positives by 85%</li>
+                            <li>Automated six Python/SQL workflows, reducing ticket turnaround time by 15%</li>
+                            <li>Built a Snowflake and Python cost dashboard that identified $7k+ in annual savings for budget owners</li>
+                            <li>Used AI copilots to draft runbooks, generate SQL checks, and summarize logs for faster triage</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="resume-section">
+                    <h2 class="resume-heading">Projects</h2>
+
+                    <div class="resume-entry">
+                        <div class="resume-row">
+                            <span class="resume-org"><a href="https://github.com/xWesty1/Wolves-Pipeline" target="_blank" rel="noopener noreferrer">Minnesota Timberwolves Data Pipeline</a></span>
+                        </div>
+                        <ul class="resume-bullets">
+                            <li>Built an NBA data pipeline ingesting 82 games and 2,132 player-stat records from an API into Snowflake</li>
+                            <li>Orchestrated daily ETL workflows with Apache Airflow and retry logic on Astronomer Cloud</li>
+                            <li>Created Power BI dashboards connected to Snowflake for analyzing NBA data</li>
+                        </ul>
+                    </div>
+
+                    <div class="resume-entry">
+                        <div class="resume-row">
+                            <span class="resume-org"><a href="https://github.com/xWesty1/RyderRank" target="_blank" rel="noopener noreferrer">Ryder Rank – Ryder Cup Team Selection</a></span>
+                        </div>
+                        <ul class="resume-bullets">
+                            <li>Built a statistical model to select the optimal 12-player U.S. Ryder Cup team</li>
+                            <li>Combined player performance metrics, regression, and linear programming to optimize team selection</li>
+                            <li>Evaluated the model through sensitivity analysis and backtesting against 2023 Ryder Cup results</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="resume-section">
+                    <h2 class="resume-heading">Leadership</h2>
+
+                    <div class="resume-entry">
+                        <div class="resume-row">
+                            <span class="resume-org">Sigma Phi Epsilon Fraternity</span>
+                            <span class="resume-meta">Minneapolis, MN</span>
+                        </div>
+                        <div class="resume-row resume-sub">
+                            <span>Chaplain</span>
+                            <span class="resume-meta">November 2024 – November 2025</span>
+                        </div>
+                        <ul class="resume-bullets">
+                            <li>Elected by peers to oversee organizational standards for a 120+ member fraternity</li>
+                            <li>Resolved 10+ conflicts through mediation with members and the leadership board</li>
+                            <li>Managed a team of six officers responsible for member conduct, policy compliance, and disciplinary actions</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="resume-section">
+                    <h2 class="resume-heading">Interests</h2>
+                    <p class="resume-interests">Guitar, Brazilian Jiu-Jitsu, Muay Thai, Fitness, Poker, Chess, Psychology, Philosophy</p>
+                </div>
+            </section>
+            </details>
         </main>
 
         <footer>
         </footer>
     </div>
-    <script src="script.js"></script>
 </body>
 
 </html>

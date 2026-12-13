@@ -220,6 +220,125 @@ footer {
     text-indent: -1.5em;
 }
 
+/* Home contact & resume */
+.contact-links {
+    margin: 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+}
+
+.contact-links .sep {
+    color: var(--dim-color);
+}
+
+.resume-toggle {
+    margin-bottom: 2rem;
+}
+
+.resume-summary {
+    list-style: none;
+    cursor: pointer;
+    color: var(--accent);
+    display: inline-block;
+    user-select: none;
+}
+
+.resume-summary::-webkit-details-marker {
+    display: none;
+}
+
+.resume-summary::before {
+    content: "+ ";
+    color: var(--dim-color);
+}
+
+.resume-toggle[open] > .resume-summary::before {
+    content: "- ";
+}
+
+.resume-summary:hover {
+    text-decoration: underline;
+}
+
+.resume-toggle[open] #resume {
+    margin-top: 1.5rem;
+}
+
+#resume {
+    display: flex;
+    flex-direction: column;
+    gap: 1.75rem;
+    font-size: 0.925rem;
+}
+
+.resume-heading {
+    display: block;
+    font-size: 0.75rem;
+    font-weight: normal;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--dim-color);
+    border-bottom: 1px solid var(--border-color);
+    padding-bottom: 0.35rem;
+    margin: 0 0 0.85rem;
+}
+
+.resume-entry + .resume-entry {
+    margin-top: 1.15rem;
+}
+
+.resume-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 1rem;
+}
+
+.resume-org {
+    font-weight: bold;
+    color: var(--text-color);
+}
+
+.resume-sub {
+    color: var(--dim-color);
+    font-style: italic;
+}
+
+.resume-meta {
+    color: var(--dim-color);
+    font-style: normal;
+    font-size: 0.85rem;
+    white-space: nowrap;
+}
+
+.resume-bullets {
+    margin: 0.4rem 0 0;
+    padding-left: 1.25rem;
+}
+
+.resume-bullets li {
+    margin-bottom: 0.25rem;
+}
+
+.resume-kv {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.resume-kv li {
+    margin-bottom: 0.3rem;
+}
+
+.resume-key {
+    font-weight: bold;
+}
+
+.resume-interests {
+    margin: 0;
+}
+
 @media (max-width: 600px) {
     .container {
         padding: 1rem;
@@ -257,5 +376,14 @@ footer {
 
     .poem p {
         font-size: 0.85rem;
+    }
+
+    .resume-row {
+        flex-direction: column;
+        gap: 0.1rem;
+    }
+
+    .resume-meta {
+        white-space: normal;
     }
 }
